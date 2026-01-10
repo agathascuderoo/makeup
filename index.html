@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scudero Makeups | Luxury Makeup Artist</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* HEADER — FAIXA PRETA FECHADA */
+    .header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:90px;
+      background:rgba(0,0,0,0.85);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    /* CONTEÚDO DO HEADER */
+    .nav{
+      max-width:1300px;
+      height:100%;
+      margin:0 auto;
+      padding:0 40px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    /* HERO */
+    .hero{
+      position:relative;
+      margin-top:90px;
+      height:70vh;
+      min-height:520px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      overflow:hidden;
+    }
+
+    .hero-img{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transform:scale(1.04);
+    }
+
+    .hero-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to bottom, rgba(0,0,0,.25), rgba(0,0,0,.9));
+      z-index:1;
+    }
+
+    /* TEXTO DO BANNER */
+    .hero-text{
+      position:relative;
+      z-index:2;
+      max-width:680px;
+      padding:100px 20px 0;
+      text-align:left;
+    }
+
+    .hero-text h1{
+      font-family:'Playfair Display', serif;
+      font-size:clamp(2.4rem,4.5vw,3.7rem);
+      line-height:1.15;
+      margin-bottom:22px;
+      color:#f3e7c3;
+      text-shadow:0 8px 30px rgba(0,0,0,0.45);
+    }
+
+    .hero-text p{
+      font-size:15.5px;
+      color:#e5e5e5;
+      max-width:520px;
+      margin-bottom:42px;
+      line-height:1.65;
+    }
+
+    .btn-gold{
+      padding:14px 42px;
+      font-size:12px;
+      letter-spacing:3px;
+      display:inline-block;
+    }
+
+    /* 🔧 AJUSTE FINAL MOBILE (SEM TEXTO TORTO) */
+    @media(max-width:900px){
+      .nav{
+        padding:0 20px;
+      }
+
+      .hero{
+        height:65vh;
+      }
+
+      .hero-text{
+        padding:80px 16px 0;
+        text-align:center;
+        max-width:100%;
+        margin:0 auto;
+      }
+
+      .hero-text h1,
+      .hero-text p{
+        margin-left:auto;
+        margin-right:auto;
+      }
+
+      .btn-gold{
+        margin-left:auto;
+        margin-right:auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <ul class="menu">
+      <li></li>
+      <li>Sobre</li>
+      <li>Serviços</li>
+    </ul>
+
+    <img src="logo.png" alt="Scudero Makeups" class="logo">
+
+    <ul class="menu">
+      <li></li>
+      <li>Contato</li>
+      <li class="cta">
+        <a href="https://wa.me/5548998571769" target="_blank">Agendar</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <img src="hero.jpg" class="hero-img" alt="Luxury Makeup">
+
+  <div class="hero-text">
+    <h1>Maquiagem de Luxo<br>com Acabamento Impecável</h1>
+    <p>Atendimento exclusivo e técnica de alto padrão para mulheres que valorizam elegância, presença e sofisticação.</p>
+    <a href="https://wa.me/5548998571769" target="_blank" class="btn-gold">AGENDAR HORÁRIO</a>
+  </div>
+</section>
+
+
+<!-- SOBRE -->
+<section class="about">
+  <div class="about-container">
+    <div class="about-photo">
+      <img src="about.jpg" alt="Agatha Scudero">
+    </div>
+
+    <div class="about-text">
+      <h2 class="gold-title">Seja bem-vinda.</h2>
+      <p><strong>Agatha Scudero</strong> — maquiagem como experiência, não apenas serviço.</p>
+      <p>Atendimento exclusivo, técnica refinada e atenção total aos detalhes.</p>
+      <p>Beleza sem excessos. Elegância que permanece.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2 class="gold-title">Serviços Exclusivos</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="glow.jpg">
+      <h3>Make Glow</h3>
+      <p>Pele iluminada e acabamento sofisticado.</p>
+      <a href="https://wa.me/5548998571769" target="_blank">Agendar</a>
+    </div>
+
+    <div class="card">
+      <img src="blindada.jpg">
+      <h3>Make Blindada</h3>
+      <p>Alta performance e longa duração.</p>
+      <a href="https://wa.me/5548998571769" target="_blank">Agendar</a>
+    </div>
+
+    <div class="card">
+      <img src="kids.jpg">
+      <h3>Beauty Kids</h3>
+      <p>Delicadeza e cuidado para momentos especiais.</p>
+      <a href="https://wa.me/5548998571769" target="_blank">Agendar</a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <h2 class="gold-title">Sua beleza merece excelência.</h2>
+  <p>Agende seu horário e viva uma experiência exclusiva.</p>
+
+  <div class="footer-buttons vertical">
+    <a href="https://wa.me/5548998571769?text=Olá! Vim pelo site e gostaria de agendar ✨" target="_blank" class="btn-footer">
+      WhatsApp
+    </a>
+
+    <a href="https://www.instagram.com/scuderomakeups" target="_blank" class="btn-footer">
+      Instagram
+    </a>
+  </div>
+<!-- MAPA -->
+<div class="location">
+  <h3 class="gold-title">Atendimento em Florianópolis · SC</h3>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113370.91146064564!2d-48.594704!3d-27.594803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9527394f59e3c6b1%3A0x35edc9d56c7c9f4!2sFlorian%C3%B3polis%2C%20SC!5e0!3m2!1spt-BR!2sbr!4v1704580000000"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</div>
+</section>
+
+<footer class="footer">
+  <img src="logo.png" class="footer-logo">
+  <p>© 2026 Scudero Makeups · Luxury Makeup Experience</p>
+</footer>
+
+</body>
+</html>
